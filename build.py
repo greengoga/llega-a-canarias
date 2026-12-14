@@ -15,7 +15,7 @@ DIST = os.path.join(HERE, "dist")
 
 BASE_URL = "https://greengoga.github.io/llega-a-canarias/"   # URL pública de GitHub Pages
 REPO_URL = "https://github.com/greengoga/llega-a-canarias"
-GOATCOUNTER_CODE = ""   # p. ej. "llega-a-canarias" cuando exista la cuenta; vacío = sin analítica
+GOATCOUNTER_CODE = "llega-a-canarias"   # p. ej. "llega-a-canarias" cuando exista la cuenta; vacío = sin analítica
 
 DATA = json.load(open(os.path.join(SRC, "tiendas.json"), encoding="utf-8"))
 FECHA = DATA["consultado"]
@@ -259,7 +259,7 @@ def build_legal():
 <p><b>Marcas:</b> los nombres de tiendas se citan solo para informar sobre sus envíos; no hay relación con ellas.</p>
 </section>
 """
-    return page("Aviso legal y privacidad – ¿Llega a Canarias?", "Aviso legal y política de privacidad.", body, 1, "aviso-legal/")
+    return page("Aviso legal y privacidad – ¿Llega a Canarias?", "Aviso legal y política de privacidad de ¿Llega a Canarias?: quién lo hace, qué datos se recogen y fuentes.", body, 1, "aviso-legal/")
 
 
 def write(rel, content):
